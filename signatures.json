@@ -1,0 +1,250 @@
+{
+  "jquery": {
+    "filename": "(?:jquery(?:[-\\.](\\d+\\.\\d+\\.\\d+))?\\.min\\.js|jquery[-\\.](\\d+\\.\\d+\\.\\d+)\\.js)",
+    "url_path": "/jquery/(\\d+\\.\\d+\\.\\d+)/",
+    "embedded": "",
+    "runtime": "\\$\\(\\s*document\\)\\.ready|jQuery\\("
+  },
+  "jquery-validate": {
+    "filename": "(?:jquery\\.validate[-\\.](\\d+\\.\\d+\\.\\d+)\\.min\\.js|/jquery-validate/(\\d+\\.\\d+\\.\\d+)/)",
+    "url_path": "/jquery-validate/(\\d+\\.\\d+\\.\\d+)/",
+    "embedded": "",
+    "runtime": "jQuery\\.validator"
+  },
+  "react": {
+    "filename": "(?:react(?:[-\\.](\\d+\\.\\d+\\.\\d+))?\\.js|react[-\\.](\\d+\\.\\d+\\.\\d+)\\.js)",
+    "url_path": "/react/(\\d+\\.\\d+\\.\\d+)/",
+    "embedded": "React\\.version\\s*=\\s*['\\\"]?(\\d+\\.\\d+\\.\\d+)['\\\"]?",
+    "runtime": "React\\.createElement|ReactDOM\\.render"
+  },
+  "vue": {
+    "filename": "(?:vue(?:[-\\.](\\d+\\.\\d+\\.\\d+))?\\.js|vue[-\\.](\\d+\\.\\d+\\.\\d+)\\.js)",
+    "url_path": "/vue/(\\d+\\.\\d+\\.\\d+)/",
+    "embedded": "Vue\\.version\\s*=\\s*['\\\"]?(\\d+\\.\\d+\\.\\d+)['\\\"]?",
+    "runtime": "Vue\\.component|new Vue\\("
+  },
+  "angular": {
+    "filename": "(?:angular(?:[-\\.](\\d+\\.\\d+\\.\\d+))?\\.js|angular[-\\.](\\d+\\.\\d+\\.\\d+)\\.js)",
+    "url_path": "/angular/(\\d+\\.\\d+\\.\\d+)/",
+    "embedded": "angular\\.version\\s*[:=]\\s*['\\\"]?(\\d+\\.\\d+\\.\\d+)['\\\"]?",
+    "runtime": "angular\\.module|angular\\.bootstrap"
+  },
+  "lodash": {
+    "filename": "(?:lodash(?:[-\\.](\\d+\\.\\d+\\.\\d+))?\\.js|lodash[-\\.](\\d+\\.\\d+\\.\\d+)\\.js)",
+    "url_path": "/lodash/(\\d+\\.\\d+\\.\\d+)/",
+    "embedded": "lodash\\.VERSION\\s*=\\s*['\\\"]?(\\d+\\.\\d+\\.\\d+)['\\\"]?",
+    "runtime": "_\\.cloneDeep|_\\.map\\("
+  },
+  "moment": {
+    "filename": "(?:moment(?:[-\\.](\\d+\\.\\d+\\.\\d+))?\\.js|moment[-\\.](\\d+\\.\\d+\\.\\d+)\\.js)",
+    "url_path": "/moment/(\\d+\\.\\d+\\.\\d+)/",
+    "embedded": "moment\\.version\\s*=\\s*['\\\"]?(\\d+\\.\\d+\\.\\d+)['\\\"]?",
+    "runtime": "moment\\("
+  },
+  "core-js": {
+    "filename": "(?:core-js(?:[-\\.](\\d+\\.\\d+\\.\\d+))?\\.js|core-js[-\\.](\\d+\\.\\d+\\.\\d+)\\.js)",
+    "url_path": "/core-js/(\\d+\\.\\d+\\.\\d+)/",
+    "embedded": "core-js.*?version['\\\"]?\\s*[:=]\\s*['\\\"](\\d+\\.\\d+\\.\\d+)['\\\"]",
+    "runtime": "__core-js_shared__|core-js"
+  },
+  "bootstrap": {
+    "filename": "(?:bootstrap(?:[-\\.](\\d+\\.\\d+\\.\\d+))?\\.min\\.js|bootstrap[-\\.](\\d+\\.\\d+\\.\\d+)\\.js)",
+    "url_path": "/bootstrap/(\\d+\\.\\d+\\.\\d+)/",
+    "embedded": "",
+    "runtime": "\\.modal\\(|\\.tooltip\\("
+  },
+  "backbone": {
+    "filename": "(?:backbone(?:[-\\.](\\d+\\.\\d+\\.\\d+))?\\.js|backbone[-\\.](\\d+\\.\\d+\\.\\d+)\\.js)",
+    "url_path": "/backbone/(\\d+\\.\\d+\\.\\d+)/",
+    "embedded": "",
+    "runtime": "Backbone\\.Model|Backbone\\.View"
+  },
+  "ember": {
+    "filename": "(?:ember(?:[-\\.](\\d+\\.\\d+\\.\\d+))?\\.js|ember[-\\.](\\d+\\.\\d+\\.\\d+)\\.js)",
+    "url_path": "/ember/(\\d+\\.\\d+\\.\\d+)/",
+    "embedded": "",
+    "runtime": "Ember\\.Application|Ember\\.Component"
+  },
+  "d3": {
+    "filename": "(?:d3(?:[-\\.](\\d+\\.\\d+\\.\\d+))?\\.js|d3[-\\.](\\d+\\.\\d+\\.\\d+)\\.js)",
+    "url_path": "/d3/(\\d+\\.\\d+\\.\\d+)/",
+    "embedded": "",
+    "runtime": "d3\\."
+  },
+  "chart.js": {
+    "filename": "(?:chart(?:\\.js|\\.min\\.js)|Chart[-\\.](\\d+\\.\\d+\\.\\d+)\\.js)",
+    "url_path": "/chart(?:\\.js|)/?(\\d+\\.\\d+\\.\\d+)/",
+    "embedded": "Chart\\.version\\s*=\\s*['\\\"]?(\\d+\\.\\d+\\.\\d+)['\\\"]?",
+    "runtime": "new Chart\\("
+  },
+  "three.js": {
+    "filename": "(?:three(?:[-\\.](\\d+\\.\\d+\\.\\d+))?\\.js|three[-\\.](\\d+\\.\\d+\\.\\d+)\\.js)",
+    "url_path": "/three/(\\d+\\.\\d+\\.\\d+)/",
+    "embedded": "THREE\\.REVISION\\s*=\\s*['\\\"]?(\\d+)['\\\"]?",
+    "runtime": "THREE\\."
+  },
+  "axios": {
+    "filename": "(?:axios(?:[-\\.](\\d+\\.\\d+\\.\\d+))?\\.js|axios[-\\.](\\d+\\.\\d+\\.\\d+)\\.js)",
+    "url_path": "/axios/(\\d+\\.\\d+\\.\\d+)/",
+    "embedded": "axios\\.version\\s*=\\s*['\\\"]?(\\d+\\.\\d+\\.\\d+)['\\\"]?",
+    "runtime": "axios\\."
+  },
+  "swiper": {
+    "filename": "(?:swiper(?:[-\\.](\\d+\\.\\d+\\.\\d+))?\\.min\\.js|/swiper/(\\d+\\.\\d+\\.\\d+)/)",
+    "url_path": "/swiper/(\\d+\\.\\d+\\.\\d+)/",
+    "embedded": "",
+    "runtime": "Swiper\\("
+  },
+  "fontawesome": {
+    "filename": "(?:fontawesome|fa-solid-900(?:[-\\.](\\d+\\.\\d+\\.\\d+))?\\.js)",
+    "url_path": "/fontawesome/(\\d+\\.\\d+\\.\\d+)/",
+    "embedded": "",
+    "runtime": "FontAwesome|fa-"
+  },
+  "vue-i18n": {
+    "filename": "vue-i18n[-.]?(\\d+\\.\\d+\\.\\d+)\\.js",
+    "url_path": "/vue-i18n/(\\d+\\.\\d+\\.\\d+)/",
+    "embedded": "",
+    "runtime": "VueI18n"
+  },
+  "jquery": {
+    "file_patterns": ["jquery[-.]([0-9.]+)\\.js", "jquery\\.min\\.js"],
+    "runtime_patterns": ["jQuery v([0-9.]+)", "jQuery JavaScript Library v([0-9.]+)"]
+  },
+  "jquery-validate": {
+    "file_patterns": ["jquery\\.validate[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": []
+  },
+  "bootstrap": {
+    "file_patterns": ["bootstrap[-.]([0-9.]+)\\.css", "bootstrap[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": ["Bootstrap v([0-9.]+)"]
+  },
+  "fontawesome": {
+    "file_patterns": ["fontawesome[-.]([0-9.]+)\\.js", "all[-.]([0-9.]+)\\.css"],
+    "runtime_patterns": ["fontawesome-free-([0-9.]+)"]
+  },
+  "core-js": {
+    "file_patterns": ["core[-]?js[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": ["core-js.*?([0-9.]+)"]
+  },
+  "react": {
+    "file_patterns": ["react[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": ["React v([0-9.]+)", "react-dom.*?([0-9.]+)"]
+  },
+  "vue.js": {
+    "file_patterns": ["vue[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": ["Vue\\.version.*?([0-9.]+)"]
+  },
+  "angularjs": {
+    "file_patterns": ["angular[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": ["angular\\.version.*?([0-9.]+)"]
+  },
+  "ember.js": {
+    "file_patterns": ["ember[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": ["Ember\\.VERSION.*?([0-9.]+)"]
+  },
+  "backbone.js": {
+    "file_patterns": ["backbone[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": ["Backbone\\.VERSION.*?([0-9.]+)"]
+  },
+  "lodash": {
+    "file_patterns": ["lodash[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": ["lodash.*?([0-9.]+)"]
+  },
+  "underscore": {
+    "file_patterns": ["underscore[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": ["_.VERSION.*?([0-9.]+)"]
+  },
+  "moment.js": {
+    "file_patterns": ["moment[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": ["moment\\.version.*?([0-9.]+)"]
+  },
+  "d3.js": {
+    "file_patterns": ["d3[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": ["d3.version.*?([0-9.]+)"]
+  },
+  "chart.js": {
+    "file_patterns": ["chart[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": ["Chart\\.version.*?([0-9.]+)"]
+  },
+  "three.js": {
+    "file_patterns": ["three[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": ["REVISION:\\s*'([0-9]+)'"]
+  },
+  "polyfill.io": {
+    "file_patterns": ["polyfill.*service.*"],
+    "runtime_patterns": []
+  },
+  "handlebars": {
+    "file_patterns": ["handlebars[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": ["Handlebars\\.VERSION.*?([0-9.]+)"]
+  },
+  "knockout": {
+    "file_patterns": ["knockout[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": ["ko\\.version.*?([0-9.]+)"]
+  },
+  "rxjs": {
+    "file_patterns": ["rxjs[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": ["Rx\\.version.*?([0-9.]+)"]
+  },
+  "typescript": {
+    "file_patterns": ["typescript[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": []
+  },
+  "requirejs": {
+    "file_patterns": ["require[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": ["requirejs.*?([0-9.]+)"]
+  },
+  "modernizr": {
+    "file_patterns": ["modernizr[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": ["Modernizr v([0-9.]+)"]
+  },
+  "yui": {
+    "file_patterns": ["yui[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": ["YUI.*?([0-9.]+)"]
+  },
+  "dojo": {
+    "file_patterns": ["dojo[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": ["dojo\\.version.*?([0-9.]+)"]
+  },
+  "highcharts": {
+    "file_patterns": ["highcharts[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": ["Highcharts v([0-9.]+)"]
+  },
+  "leaflet": {
+    "file_patterns": ["leaflet[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": ["Leaflet.*?([0-9.]+)"]
+  },
+  "video.js": {
+    "file_patterns": ["video[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": ["videojs.*?([0-9.]+)"]
+  },
+  "ckeditor": {
+    "file_patterns": ["ckeditor[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": ["CKEDITOR\\.version.*?([0-9.]+)"]
+  },
+  "tinymce": {
+    "file_patterns": ["tinymce[-.]([0-9.]+)\\.js"],
+    "runtime_patterns": ["tinymce.*?([0-9.]+)"]
+  },
+  "jquery": {
+    "filename": "jquery[-.](\\d+\\.\\d+\\.\\d+).*\\.js",
+    "url_path": "jquery",
+    "embedded": "jQuery v(\\d+\\.\\d+\\.\\d+)"
+  },
+  "lodash": {
+    "filename": "lodash[-.](\\d+\\.\\d+\\.\\d+).*\\.js",
+    "url_path": "lodash",
+    "embedded": "lodash v(\\d+\\.\\d+\\.\\d+)"
+  },
+  "react": {
+    "filename": "react[-.](\\d+\\.\\d+\\.\\d+).*\\.js",
+    "url_path": "react",
+    "embedded": "React v(\\d+\\.\\d+\\.\\d+)"
+  },
+  "vue": {
+    "filename": "vue[-.](\\d+\\.\\d+\\.\\d+).*\\.js",
+    "url_path": "vue",
+    "embedded": "Vue v(\\d+\\.\\d+\\.\\d+)"
+  }
+}
