@@ -26,7 +26,8 @@ BANNER = r""" ...
  ░▒▓██████▓▒░░▒▓███████▓▒░ ░▒▓██████▓▒░░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░▒▓█▓▒░        ░▒▓█▓▒░     
                                                                                                                                                    
 ==========================================================      
-Comprueba si existe problemillas con dependencias JS
+Comprueba si existe errores con dependencias JS
+Verificación de firmas y hashes en paquetes descargados
                 m10sec@proton.me 
 ==========================================================  
 
